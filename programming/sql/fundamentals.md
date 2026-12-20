@@ -1,11 +1,11 @@
 ---
-description: www.sqlbolt.com was the main source to study the concepts described.
+description: www.sqlbolt.com was the main source to study the concepts described
 cover: >-
   https://images.unsplash.com/photo-1566228015668-4c45dbc4e2f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxOTcwMjR8MHwxfHNlYXJjaHw3fHxibHVlfGVufDB8fHx8MTc5NzgwNjM1Nnww&ixlib=rb-4.1.0&q=85
 coverY: 0
 ---
 
-# SQL Fundamentals
+# Fundamentals
 
 ## SQL Lesson 1: SELECT queries 101
 
