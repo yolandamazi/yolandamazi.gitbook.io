@@ -15,12 +15,20 @@
 
 ## — certificates
 
+```yaml
+hidden: true
+```
+
 * [Microsoft Azure AI Fundamentals](certificates/microsoft-azure-ai-fundamentals.md)
 * [AWS Certified AI Practitioner](certificates/aws-certified-ai-practitioner.md)
 * [Google Cybersecurity Profesional Certificate](certificates/google-cybersecurity-profesional-certificate.md)
 * [AWS Certified Cloud Practitioner](certificates/aws-certified-cloud-practitioner.md)
 
 ## — languages
+
+```yaml
+hidden: true
+```
 
 * [FR](languages/fr/README.md)
   * [Grammar](languages/fr/grammar.md)

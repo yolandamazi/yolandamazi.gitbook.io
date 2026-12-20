@@ -69,3 +69,72 @@ WHERE condition(s)
 ORDER BY column ASC/DESC
 LIMIT num_limit OFFSET num_offset;
 ```
+
+### INNER JOIN
+
+It is a process that matches rows from the first table and the second table which have the same key (as defined by the ON constraint) to create a result row with the combined columns from both tables.
+
+```sql
+SELECT column, another_table_column, …
+FROM mytable
+INNER JOIN another_table 
+    ON mytable.id = another_table.id
+WHERE condition(s)
+ORDER BY column ASC/DESC
+LIMIT num_limit OFFSET num_offset;
+```
+
+### OUTER JOINS
+
+* LEFT JOIN simply includes rows from A regardless of whether a matching row is found in B.
+* RIGHT JOIN is the same, but reversed, keeping rows in B regardless of whether a match is found in A.
+* FULL JOIN simply means that rows from both tables are kept, regardless of whether a matching row exists in the other table.
+
+```sql
+SELECT column, another_column, …
+FROM mytable
+LEFT/RIGHT/FULL JOIN another_table 
+    ON mytable.id = another_table.matching_id
+WHERE condition(s)
+ORDER BY column, … ASC/DESC
+LIMIT num_limit OFFSET num_offset;
+```
+
+### NULL
+
+```sql
+SELECT column, another_column, …
+FROM mytable
+INNER/LEFT/RIGHT/FULL JOIN another_table 
+    ON mytable.id = another_table.matching_id
+WHERE column IS/IS NOT NULL
+WHERE condition(s)
+ORDER BY column, … ASC/DESC
+LIMIT num_limit OFFSET num_offset;
+```
+
+### Queries with expressions
+
+You can also use expressions to write more complex logic on column values in a query. These expressions can use mathematical and string functions along with basic arithmetic to transform values when the query is executed
+
+```sql
+SELECT col_expression AS expr_description, …
+FROM mytable;
+```
+
+For example;
+
+```sql
+SELECT particle_speed / 2.0 AS half_particle_speed
+FROM physics_data
+WHERE ABS(particle_position) * 10.0 > 500;
+```
+
+Regular columns and even tables can also have aliases
+
+```sql
+SELECT column AS better_column_name, …
+FROM a_long_widgets_table_name AS mywidgets
+INNER JOIN widget_sales
+  ON mywidgets.id = widget_sales.widget_id;
+```
