@@ -105,7 +105,7 @@ LIMIT num_limit OFFSET num_offset;
 ```sql
 SELECT column, another_column, …
 FROM mytable
-INNER/LEFT/RIGHT/FULL JOIN another_table 
+INNER/OUTER/LEFT/RIGHT/FULL JOIN another_table 
     ON mytable.id = another_table.matching_id
 WHERE column IS/IS NOT NULL
 WHERE condition(s)
@@ -137,4 +137,59 @@ SELECT column AS better_column_name, …
 FROM a_long_widgets_table_name AS mywidgets
 INNER JOIN widget_sales
   ON mywidgets.id = widget_sales.widget_id;
+```
+
+### Queries with aggregates (Pt. 1)
+
+#### Common aggregate functions
+
+SQL also supports the use of aggregate expressions (or functions) that allow you to summarize information about a group of rows of data
+
+```sql
+SELECT AGG_FUNC(column_or_expression) AS aggregate_description, …
+FROM mytable
+WHERE constraint_expression;
+```
+
+Some functions (AGG\_FUNC) could be:
+
+<table><thead><tr><th width="149.5999755859375">Function</th><th>Description</th></tr></thead><tbody><tr><td>COUNT(*), COUNT(column)</td><td>A common function used to counts the number of rows in the group if no column name is specified. Otherwise, count the number of rows in the group with non-NULL values in the specified column.</td></tr><tr><td>MIN(column)</td><td>Finds the smallest numerical value in the specified column for all rows in the group.</td></tr><tr><td>MAX(column)</td><td>Finds the largest numerical value in the specified column for all rows in the group</td></tr><tr><td>AVG(column)</td><td>Finds the average numerical value in the specified column for all rows in the group</td></tr><tr><td>SUM(column)</td><td>Finds the sum of all numerical values in the specified column for the rows in the group</td></tr></tbody></table>
+
+#### Grouped aggregate functions
+
+In addition to aggregating across all the rows, you can instead apply the aggregate functions to individual groups of data within that group. The GROUP BY clause works by grouping rows that have the same value in the column specified.
+
+The difference between DISTINCT and GROUP BY is that, DISTINCT groups rows that all the values are the same, while GROUP BY, only groups the coincidences done in that column
+
+```sql
+SELECT AGG_FUNC(column_or_expression) AS aggregate_description, …
+FROM mytable
+WHERE constraint_expression
+GROUP BY column;
+```
+
+### Queries with aggregates (Pt. 2)
+
+GROUP BY clause is executed after the WHERE clause. So to filter the grouped rows, SQL allows us to do this by adding an additional HAVING clause which is used specifically with the GROUP BY clause to allow us to filter grouped rows from the result set.
+
+```sql
+SELECT group_by_column, AGG_FUNC(column_expression) AS aggregate_result_alias, …
+FROM mytable
+WHERE condition
+GROUP BY column
+HAVING group_condition;
+```
+
+### SOrder of execution of a Query
+
+```sql
+SELECT DISTINCT column, AGG_FUNC(column_or_expression), …
+FROM mytable
+    INNER/OUTER/LEFT/RIGHT/FULL JOIN another_table
+      ON mytable.column = another_table.column
+    WHERE constraint_expression
+    GROUP BY column
+    HAVING constraint_expression
+    ORDER BY column ASC/DESC
+    LIMIT count OFFSET COUNT;
 ```
