@@ -57,7 +57,7 @@ WHERE condition(s)
 ORDER BY column ASC/DESC;
 ```
 
-### Select query with limited rows
+### Select query with limited rows (subset)
 
 * Limit: sirve para definir cuantos rows, quiere que aparezcan
 * Offset: para indicar cuando debe empezar a contar los rows
@@ -70,7 +70,7 @@ ORDER BY column ASC/DESC
 LIMIT num_limit OFFSET num_offset;
 ```
 
-### INNER JOIN
+## SQL Lesson 6: Multi-table queries with JOINs (INNER JOIN)
 
 It is a process that matches rows from the first table and the second table which have the same key (as defined by the ON constraint) to create a result row with the combined columns from both tables.
 
@@ -84,7 +84,7 @@ ORDER BY column ASC/DESC
 LIMIT num_limit OFFSET num_offset;
 ```
 
-### OUTER JOINS
+## SQL Lesson 7: OUTER JOINS
 
 * LEFT JOIN simply includes rows from A regardless of whether a matching row is found in B.
 * RIGHT JOIN is the same, but reversed, keeping rows in B regardless of whether a match is found in A.
@@ -100,7 +100,7 @@ ORDER BY column, … ASC/DESC
 LIMIT num_limit OFFSET num_offset;
 ```
 
-### NULL
+## SQL Lesson 8: NULLs
 
 ```sql
 SELECT column, another_column, …
@@ -113,7 +113,7 @@ ORDER BY column, … ASC/DESC
 LIMIT num_limit OFFSET num_offset;
 ```
 
-### Queries with expressions
+## SQL Lesson 9: Queries with expressions
 
 You can also use expressions to write more complex logic on column values in a query. These expressions can use mathematical and string functions along with basic arithmetic to transform values when the query is executed
 
@@ -139,7 +139,7 @@ INNER JOIN widget_sales
   ON mywidgets.id = widget_sales.widget_id;
 ```
 
-### Queries with aggregates (Pt. 1)
+## SQL Lesson 10: Queries with aggregates (Pt. 1)
 
 #### Common aggregate functions
 
@@ -168,7 +168,7 @@ WHERE constraint_expression
 GROUP BY column;
 ```
 
-### Queries with aggregates (Pt. 2)
+## SQL Lesson 11: Queries with aggregates (Pt. 2)
 
 GROUP BY clause is executed after the WHERE clause. So to filter the grouped rows, SQL allows us to do this by adding an additional HAVING clause which is used specifically with the GROUP BY clause to allow us to filter grouped rows from the result set.
 
@@ -180,7 +180,7 @@ GROUP BY column
 HAVING group_condition;
 ```
 
-### SOrder of execution of a Query
+## SQL Lesson 12: Order of execution of a Query
 
 ```sql
 SELECT DISTINCT column, AGG_FUNC(column_or_expression), …
