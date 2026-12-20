@@ -9,7 +9,7 @@
 ## — programming
 
 * [SQL](programming/sql/README.md)
-  * [SQLBolt Lessons](programming/sql/sqlbolt-lessons.md)
+  * [SQL Fundamentals](programming/sql/sql-fundamentals.md)
 * [Git & GitHub](programming/git-and-github/README.md)
   * [Cómo subir proyectos a GitHub](programming/git-and-github/como-subir-proyectos-a-github.md)
 

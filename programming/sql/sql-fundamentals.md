@@ -1,4 +1,8 @@
-# SQLBolt Lessons
+---
+description: www.sqlbolt.com was the main source to study the concepts described.
+---
+
+# SQL Fundamentals
 
 ## SQL Lesson 1: SELECT queries 101
 
