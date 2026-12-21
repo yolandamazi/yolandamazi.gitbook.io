@@ -117,7 +117,7 @@ engine = create_engine('sqlite:///:memory:')
 pd.read_sql("SELECT * FROM my_table;", engine)
 pd.read_sql_table('my_table', engine)
 pd.read_sql_query("SELECT * FROM my_table;", engine)
-df.to_sql( , en 'myDf' gine)
+df.to_sql('myDf', engine)
 ```
 
 ## Selection
@@ -135,6 +135,6 @@ s['b']
 >>> -5
 df[1:] 
 >>> Country Capital Population
-  1 India New Delhi 1303171035
-  2 Brazil Brasília 207847528
+1 India New Delhi 1303171035
+2 Brazil Brasília 207847528
 ```
