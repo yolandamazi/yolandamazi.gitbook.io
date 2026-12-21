@@ -105,3 +105,36 @@ df.to_excel('myDataFrame.xlsx', sheet_name='Sheet_1')
 xlsx = pd.ExcelFile('file.xls') #.xls is also an option
 df = pd.read_excel(xlsx, 'Sheet_1')
 ```
+
+## Read and Write to SQL Query or Database Table
+
+* read\_sql() is a convenience wrapper around read\_sql\_table() and read\_sql\_query()
+
+```python
+from sqlalchemy import create_engine
+
+engine = create_engine('sqlite:///:memory:')
+pd.read_sql("SELECT * FROM my_table;", engine)
+pd.read_sql_table('my_table', engine)
+pd.read_sql_query("SELECT * FROM my_table;", engine)
+df.to_sql( , en 'myDf' gine)
+```
+
+## Selection
+
+### Getting
+
+```python
+#Get one element 
+s[label]
+#Get row/subset of a DataFrame
+df[range/index] 
+
+#Example 
+s['b']
+>>> -5
+df[1:] 
+>>> Country Capital Population
+  1 India New Delhi 1303171035
+  2 Brazil Brasília 207847528
+```
