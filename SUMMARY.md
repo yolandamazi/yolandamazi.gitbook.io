@@ -6,12 +6,18 @@
 
 * [#1. Project](learn-with-udemy/1.-project.md)
 
-## — programming
+## — notes
 
-* [SQL](programming/sql/README.md)
-  * [Fundamentals](programming/sql/fundamentals.md)
-* [Git & GitHub](programming/git-and-github/README.md)
-  * [Cómo subir proyectos a GitHub](programming/git-and-github/como-subir-proyectos-a-github.md)
+* [Python](notes/python/README.md)
+  * [Packages & Libraries](notes/python/packages-and-libraries/README.md)
+    * [Matplotlib](notes/python/packages-and-libraries/matplotlib.md)
+    * [NumPy](notes/python/packages-and-libraries/numpy.md)
+    * [Pandas](notes/python/packages-and-libraries/pandas.md)
+    * [Scikit-learn](notes/python/packages-and-libraries/scikit-learn.md)
+* [SQL](notes/sql/README.md)
+  * [Fundamentals](notes/sql/fundamentals.md)
+* [Git](notes/git/README.md)
+  * [GitHub | Cómo subir proyectos](notes/git/github-or-como-subir-proyectos.md)
 
 ## — certificates
 
