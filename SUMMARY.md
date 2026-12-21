@@ -8,6 +8,7 @@
 
 ## — notes
 
+* [CI/CD](notes/ci-cd.md)
 * [Python](notes/python/README.md)
   * [Packages & Libraries](notes/python/packages-and-libraries/README.md)
     * [Matplotlib](notes/python/packages-and-libraries/matplotlib.md)
